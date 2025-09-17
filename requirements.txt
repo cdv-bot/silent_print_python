@@ -1,0 +1,12 @@
+# Requirements for Silent Printer Tool
+# Thư viện cần thiết cho Silent Printer Tool
+
+# Windows-specific libraries for printer management
+pywin32>=311
+
+# GUI libraries
+tkinter
+
+# Optional: For advanced PDF handling
+# PyPDF2>=3.0.0
+# reportlab>=4.0.0

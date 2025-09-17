@@ -5,6 +5,8 @@ from utils.on_print_raw import on_print_raw
 from utils.on_print_driver import on_print_driver
 from utils.get_list_device_print import get_list_device_print
 
+HOST_URL = "https://silent-print-server.onrender.com"
+
 
 def connect_socket(self):
     self.socket_io = socketio.Client()
@@ -37,7 +39,7 @@ def connect_socket(self):
             self.icon.notify("Mất kết nối!", "Đã mất kết nối với server")
 
     try:
-        self.socket_io.connect("http://localhost:3000")
+        self.socket_io.connect(HOST_URL)
         self.socket_thread = threading.Thread(target=self.socket_io.wait, daemon=True)
         self.socket_thread.start()
     except Exception as e:
